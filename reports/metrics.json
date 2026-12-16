@@ -1,0 +1,52 @@
+[
+  {
+    "budget": "5%",
+    "lift": 3.598616,
+    "contacted": 75,
+    "events": 52,
+    "precision": 0.693333,
+    "recall": 0.179931,
+    "prevalence": 0.192667,
+    "scenario_net": 607.0
+  },
+  {
+    "budget": "10%",
+    "lift": 3.114187,
+    "contacted": 150,
+    "events": 90,
+    "precision": 0.6,
+    "recall": 0.311419,
+    "prevalence": 0.192667,
+    "scenario_net": 990.0
+  },
+  {
+    "budget": "20%",
+    "lift": 2.508651,
+    "contacted": 300,
+    "events": 145,
+    "precision": 0.483333,
+    "recall": 0.50173,
+    "prevalence": 0.192667,
+    "scenario_net": 1420.0
+  },
+  {
+    "budget": "50%",
+    "lift": 1.695502,
+    "contacted": 750,
+    "events": 245,
+    "precision": 0.326667,
+    "recall": 0.847751,
+    "prevalence": 0.192667,
+    "scenario_net": 1670.0
+  },
+  {
+    "budget": "100%",
+    "lift": 1.0,
+    "contacted": 1500,
+    "events": 289,
+    "precision": 0.192667,
+    "recall": 1.0,
+    "prevalence": 0.192667,
+    "scenario_net": 124.0
+  }
+]
